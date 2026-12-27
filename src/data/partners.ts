@@ -1,30 +1,31 @@
 import { Award, CheckCircle2 } from "lucide-react";
-import acerosArequipaLogo from "@/assets/clients/aceros-arequipa.png";
-import suneduLogo from "@/assets/clients/sunedu.png";
-import nestleLogo from "@/assets/clients/nestle.png";
-import cruzDelSurLogo from "@/assets/clients/cruz-del-sur.png";
 
 // Clientes reales (basado en el brochure)
 export const clients = [
   {
     name: "Aceros Arequipa",
     category: "Sector Industrial",
-    logo: acerosArequipaLogo,
+    logo: null as string | null,
   },
   {
     name: "SUNEDU",
     category: "Sector Institucional",
-    logo: suneduLogo,
+    logo: null as string | null,
   },
   {
     name: "Nestlé",
     category: "Sector Industrial",
-    logo: nestleLogo,
+    logo: null as string | null,
   },
   {
     name: "Cruz del Sur",
     category: "Sector Transporte",
-    logo: cruzDelSurLogo,
+    logo: null as string | null,
+  },
+  {
+    name: "Eco Plaza",
+    category: "Sector Comercial",
+    logo: null as string | null,
   },
 ];
 
