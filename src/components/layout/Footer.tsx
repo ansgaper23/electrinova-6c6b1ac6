@@ -29,6 +29,7 @@ const coverageZones = [
   { href: "/servicios-zona/canete-san-vicente", label: "Cañete y San Vicente" },
   { href: "/servicios-zona/chincha", label: "Chincha" },
   { href: "/servicios-zona/pisco", label: "Pisco y Paracas" },
+  { href: "/servicios-zona/asia", label: "Asia" },
 ];
 
 export function Footer() {

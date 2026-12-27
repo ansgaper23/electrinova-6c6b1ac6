@@ -51,6 +51,19 @@ export const localZones: LocalZone[] = [
     industries: ["Industria manufacturera", "Bodegas y almacenes", "Agroexportación", "Comercios y mercados", "Sector salud"],
   },
   {
+    slug: "asia",
+    city: "Asia",
+    region: "Cañete",
+    title: "Servicios Eléctricos Industriales en Asia | ELECTRINOVA PERÚ",
+    metaDescription:
+      "Electricistas en Asia, Cañete: pozos a tierra certificados, tableros MT-BT, subestaciones, instalaciones eléctricas y levantamiento de observaciones ITSE para hoteles, comercios e industrias. Cotiza hoy.",
+    heroHeading: "Servicios Eléctricos Industriales en Asia",
+    intro:
+      "Atendemos Asia y el corredor turístico del valle de Cañete con soluciones eléctricas integrales: instalaciones industriales, pozos a tierra certificados, mantenimiento de subestaciones y tableros MT-BT, y levantamiento de observaciones ITSE/INDECI para hoteles, restaurantes, comercios y empresas.",
+    districts: ["Asia", "Cerro Azul", "San Vicente de Cañete", "Imperial"],
+    industries: ["Hoteles y turismo", "Restaurantes y comercios", "Plantas y agroindustria", "Sector residencial"],
+  },
+  {
     slug: "pisco",
     city: "Pisco",
     region: "Ica",
