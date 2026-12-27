@@ -68,19 +68,13 @@ const Socios = () => {
               >
                 <CardContent className="p-6 text-center">
                   <div className="w-full h-24 rounded-lg mb-4 flex items-center justify-center overflow-hidden bg-white p-3">
-                    {client.logo ? (
-                      <img
-                        src={client.logo}
-                        alt={`Logo de ${client.name}`}
-                        className="max-w-full max-h-full object-contain"
-                        loading={index < 4 ? "eager" : "lazy"}
-                        decoding="async"
-                      />
-                    ) : (
-                      <span className="text-lg font-bold tracking-wide text-foreground/70 text-center">
-                        {client.name}
-                      </span>
-                    )}
+                    <img
+                      src={client.logo}
+                      alt={`Logo de ${client.name}`}
+                      className="max-w-full max-h-full object-contain"
+                      loading={index < 4 ? "eager" : "lazy"}
+                      decoding="async"
+                    />
                   </div>
                   <h3 className="font-semibold text-foreground mb-1">{client.name}</h3>
                   <p className="text-sm text-muted-foreground">{client.category}</p>
@@ -209,7 +203,7 @@ const Socios = () => {
               ¿Listo para Trabajar con Nosotros?
             </h2>
             <p className="text-lg text-primary-foreground/80">
-              Únete a empresas como Aceros Arequipa, SUNEDU, Nestlé, Cruz del Sur y Eco Plaza
+              Únete a empresas como Aceros Arequipa, SUNEDU, Nestlé y Cruz del Sur
               que ya confían en nuestros servicios eléctricos.
             </p>
             <Button

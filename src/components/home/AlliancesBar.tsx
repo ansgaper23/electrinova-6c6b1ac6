@@ -18,21 +18,15 @@ export const AlliancesBar = () => (
               key={client.name}
               className="bg-background rounded-lg px-6 py-4 border border-border/30 flex items-center justify-center h-16 hover:shadow-sm transition-shadow"
             >
-              {client.logo ? (
-                <img
-                  src={client.logo}
-                  alt={`Logo de ${client.name}`}
-                  width={100}
-                  height={40}
-                  loading="lazy"
-                  decoding="async"
-                  className="max-w-[100px] max-h-full object-contain grayscale hover:grayscale-0 transition-all duration-300"
-                />
-              ) : (
-                <span className="text-sm font-bold tracking-wide text-foreground/70 whitespace-nowrap">
-                  {client.name}
-                </span>
-              )}
+              <img
+                src={client.logo}
+                alt={`Logo de ${client.name}`}
+                width={100}
+                height={40}
+                loading="lazy"
+                decoding="async"
+                className="max-w-[100px] max-h-full object-contain grayscale hover:grayscale-0 transition-all duration-300"
+              />
             </div>
           ))}
         </div>
