@@ -35,6 +35,7 @@ export const companyInfo = {
     "San Vicente de Cañete",
     "Chincha",
     "Pisco",
+    "Asia",
     "Sur Chico"
   ]
 };

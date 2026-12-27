@@ -7,12 +7,12 @@ import { trackEvent } from "@/components/analytics/Analytics";
 const LOGO_URL = "/logo-electrinova.png";
 
 const services = [
-  "Mantenimiento de Sub Estaciones",
-  "Pozos a Tierra",
-  "Levantamiento ITSE / INDECI",
-  "Tableros MT - BT",
-  "Automatización",
-  "Instalaciones Eléctricas",
+  { label: "Mantenimiento de Sub Estaciones", href: "/servicios/mantenimiento-de-sub-estaciones" },
+  { label: "Mantenimiento de Pozos a Tierra", href: "/servicios/mantenimiento-de-pozos-a-tierra" },
+  { label: "Levantamiento de Observaciones ITSE / INDECI", href: "/servicios/levantamiento-de-observaciones-itse-indeci-en-lima" },
+  { label: "Mantenimiento de Tableros MT - BT", href: "/servicios/mantenimiento-de-tableros-mt-bt" },
+  { label: "Automatización", href: "/servicios/automatizacion" },
+  { label: "Instalaciones Eléctricas", href: "/servicios/instalaciones-electricas" },
 ];
 
 const quickLinks = [
@@ -142,16 +142,13 @@ export function Footer() {
               Nuestros Servicios
             </h3>
             <ul className="space-y-3">
-              {services.map((service) => {
-                const slug = service.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
-                return (
-                  <li key={service}>
-                    <Link to={`/servicios/${slug}`} className="text-primary-foreground/80 hover:text-accent transition-colors duration-300">
-                      {service}
-                    </Link>
-                  </li>
-                );
-              })}
+              {services.map((service) => (
+                <li key={service.href}>
+                  <Link to={service.href} className="text-primary-foreground/80 hover:text-accent transition-colors duration-300">
+                    {service.label}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
 
