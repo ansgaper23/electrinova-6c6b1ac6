@@ -2,7 +2,7 @@ import { Zap } from "lucide-react";
 import { clients } from "@/data/partners";
 
 export const AlliancesBar = () => (
-  <section className="py-12 bg-secondary/50 border-y border-border/50">
+  <section className="py-12 bg-secondary border-y border-border/50">
     <div className="container-custom">
       <div className="flex flex-col md:flex-row items-center gap-8">
         <div className="flex-shrink-0 text-center md:text-left">

@@ -125,7 +125,7 @@ const ServiciosZona = () => {
       </section>
 
       {/* Distritos e industrias */}
-      <section className="section-padding bg-secondary/50">
+      <section className="section-padding bg-secondary">
         <div className="container-custom grid grid-cols-1 md:grid-cols-2 gap-12">
           <div>
             <h2 className="text-2xl font-bold mb-6 flex items-center gap-2">

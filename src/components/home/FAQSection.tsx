@@ -38,7 +38,7 @@ const faqs = [
 ];
 
 export const FAQSection = () => (
-  <section className="section-padding bg-secondary/50">
+  <section className="section-padding bg-secondary">
     <div className="container-custom">
       <AnimatedSection>
         <div className="text-center mb-16">

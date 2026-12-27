@@ -54,7 +54,7 @@ export const CookieBanner: React.FC = () => {
           exit={{ y: 100, opacity: 0 }}
           className="fixed bottom-4 left-4 right-4 md:left-auto md:right-8 md:max-w-md z-[100]"
         >
-          <div className="bg-white border border-gray-200 shadow-2xl rounded-2xl p-6 relative overflow-hidden">
+          <div className="bg-white border border-blue-200 shadow-2xl rounded-2xl p-6 relative overflow-hidden">
             <div className="absolute top-0 left-0 w-2 h-full bg-primary" />
             
             <div className="flex items-start gap-4">
@@ -63,10 +63,10 @@ export const CookieBanner: React.FC = () => {
               </div>
               
               <div className="space-y-3">
-                <h3 className="font-bold text-gray-900 leading-tight">
+                <h3 className="font-bold text-blue-900 leading-tight">
                   Control de Privacidad y Cookies
                 </h3>
-                <p className="text-sm text-gray-600 leading-relaxed">
+                <p className="text-sm text-blue-800 leading-relaxed">
                   Utilizamos cookies para medir el origen de nuestros contactos y mejorar tu experiencia. Respetamos tu privacidad según las normativas vigentes.
                 </p>
                 
@@ -80,7 +80,7 @@ export const CookieBanner: React.FC = () => {
                   <Button 
                     variant="outline"
                     onClick={handleDecline}
-                    className="text-gray-600 border-gray-300 hover:bg-gray-50"
+                    className="text-blue-700 border-blue-300 hover:bg-blue-50"
                   >
                     Solo esenciales
                   </Button>
@@ -89,7 +89,7 @@ export const CookieBanner: React.FC = () => {
 
               <button 
                 onClick={() => setShowBanner(false)}
-                className="text-gray-400 hover:text-gray-600 transition-colors"
+                className="text-blue-400 hover:text-blue-600 transition-colors"
               >
                 <X className="w-5 h-5" />
               </button>

@@ -175,7 +175,7 @@ const ServicioDetalle = () => {
                   </Button>
                 </div>
 
-                <div className="bg-secondary/50 rounded-xl p-6 space-y-4">
+                <div className="bg-secondary rounded-xl p-6 space-y-4">
                   <h3 className="text-lg font-bold text-foreground">¿Necesitas este servicio?</h3>
                   <p className="text-sm text-muted-foreground">
                     Solicita una cotización sin compromiso. Respondemos en menos de 24 horas.
