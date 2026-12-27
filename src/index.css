@@ -24,13 +24,13 @@
     --primary: 220 48% 20%;
     --primary-foreground: 0 0% 100%;
 
-    /* Secondary: Light gray-blue */
-    --secondary: 220 20% 96%;
+    /* Secondary: Azul muy claro de marca (antes gris plomo) */
+    --secondary: 220 48% 96%;
     --secondary-foreground: 220 48% 20%;
 
-    /* Muted: Soft gray */
-    --muted: 220 15% 95%;
-    --muted-foreground: 220 10% 45%;
+    /* Muted: Azul pálido de marca (antes gris plomo) */
+    --muted: 220 45% 95%;
+    --muted-foreground: 220 25% 36%;
 
     /* Accent: Golden Yellow - darkened slightly for WCAG AA contrast on white/light backgrounds */
     --accent: 48 100% 40%;
