@@ -26,6 +26,11 @@ export const clients = [
     category: "Sector Transporte",
     logo: cruzDelSurLogo,
   },
+  {
+    name: "Eco Plaza",
+    category: "Sector Comercial",
+    logo: "/subida-dcaeabc0.png",
+  },
 ];
 
 // Marcas y proveedores con los que trabajan
