@@ -128,7 +128,7 @@ const Nosotros = () => {
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6">
                 Más de 5 Años Iluminando el Perú
               </h2>
-              <div className="space-y-4 text-primary/75">
+              <div className="space-y-4 text-primary/90">
                 <p>
                   ELECTRINOVA PERÚ nació con la visión de transformar el sector
                   de servicios eléctricos en el país. Desde nuestros inicios, nos hemos
@@ -165,7 +165,7 @@ const Nosotros = () => {
       </section>
 
       {/* Mission, Vision Section */}
-      <section className="section-padding bg-primary/5">
+      <section className="section-padding bg-secondary">
         <div className="container-custom">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {/* Misión */}
@@ -178,7 +178,7 @@ const Nosotros = () => {
                   </div>
                   <h3 className="text-2xl font-bold text-foreground">Misión</h3>
                 </div>
-                <p className="text-primary/75 leading-relaxed">
+                <p className="text-primary/90 leading-relaxed">
                   Brindar servicios eléctricos de alta calidad que superen las expectativas
                   de nuestros clientes, garantizando seguridad, eficiencia y durabilidad
                   en cada proyecto. Nos comprometemos a utilizar las mejores prácticas
@@ -197,7 +197,7 @@ const Nosotros = () => {
                   </div>
                   <h3 className="text-2xl font-bold text-foreground">Visión</h3>
                 </div>
-                <p className="text-primary/75 leading-relaxed">
+                <p className="text-primary/90 leading-relaxed">
                   Ser reconocidos como la empresa líder en servicios eléctricos del Perú,
                   destacando por nuestra excelencia técnica, innovación constante y
                   compromiso con la satisfacción del cliente. Aspiramos a expandir
