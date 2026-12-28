@@ -4,7 +4,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/seo/SEO";
 import { Link } from "react-router-dom";
-// Imagen original de la sección "Nuestra Historia" — no modificar
+// Imagen original de la sección "Nuestra Historia"
 const equipoTrabajoImg =
   "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=1200&h=1200&fit=crop";
 
