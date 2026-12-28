@@ -35,7 +35,7 @@ const Socios = () => {
             <h1 className="text-4xl md:text-5xl font-bold text-primary-foreground mb-6">
               Nuestros <span className="text-gradient-accent">Clientes</span> y Socios
             </h1>
-            <p className="text-lg text-primary-foreground/80">
+            <p className="text-lg text-primary-foreground/90">
               Trabajamos con empresas líderes y utilizamos equipos de las mejores marcas
               para garantizar la calidad de nuestros servicios.
             </p>
@@ -54,7 +54,7 @@ const Socios = () => {
             <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
               Empresas que Confían en Nosotros
             </h2>
-            <p className="text-muted-foreground max-w-2xl mx-auto">
+            <p className="text-foreground/80 max-w-2xl mx-auto">
               Hemos trabajado con empresas líderes en diversos sectores de la industria peruana
             </p>
           </div>
@@ -77,7 +77,7 @@ const Socios = () => {
                     />
                   </div>
                   <h3 className="font-semibold text-foreground mb-1">{client.name}</h3>
-                  <p className="text-sm text-muted-foreground">{client.category}</p>
+                  <p className="text-sm text-foreground/75">{client.category}</p>
                 </CardContent>
               </Card>
             ))}
@@ -86,7 +86,7 @@ const Socios = () => {
       </section>
 
       {/* Partners Grid */}
-      <section className="section-padding bg-secondary/30">
+      <section className="section-padding bg-blue-50">
         <div className="container-custom">
           <div className="text-center mb-12">
             <span className="inline-flex items-center gap-2 text-accent font-semibold mb-4">
@@ -96,7 +96,7 @@ const Socios = () => {
             <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
               Equipos y Proveedores
             </h2>
-            <p className="text-muted-foreground max-w-2xl mx-auto">
+            <p className="text-foreground/80 max-w-2xl mx-auto">
               Trabajamos con equipos y materiales de marcas reconocidas mundialmente
             </p>
           </div>
@@ -109,12 +109,12 @@ const Socios = () => {
                 style={{ animationDelay: `${index * 0.05}s` }}
               >
                 <CardContent className="p-6 text-center">
-                  <div className="w-full h-16 bg-muted rounded-lg mb-4 flex items-center justify-center overflow-hidden">
+                  <div className="w-full h-16 bg-blue-100 rounded-lg mb-4 flex items-center justify-center overflow-hidden">
                     <div className="text-xl font-bold text-primary group-hover:text-accent transition-colors">
                       {partner.name}
                     </div>
                   </div>
-                  <p className="text-sm text-muted-foreground">{partner.category}</p>
+                  <p className="text-sm text-foreground/75">{partner.category}</p>
                 </CardContent>
               </Card>
             ))}
@@ -149,7 +149,7 @@ const Socios = () => {
                     </div>
                     <div>
                       <h3 className="text-xl font-semibold text-foreground mb-2">{benefit.title}</h3>
-                      <p className="text-muted-foreground">{benefit.description}</p>
+                      <p className="text-foreground/80">{benefit.description}</p>
                     </div>
                   </div>
                 </CardContent>
@@ -160,7 +160,7 @@ const Socios = () => {
       </section>
 
       {/* Certifications Section */}
-      <section className="section-padding bg-secondary/30">
+      <section className="section-padding bg-blue-50">
         <div className="container-custom">
           <div className="text-center mb-12">
             <span className="inline-flex items-center gap-2 text-accent font-semibold mb-4">
@@ -170,7 +170,7 @@ const Socios = () => {
             <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
               Certificaciones y Acreditaciones
             </h2>
-            <p className="text-muted-foreground max-w-2xl mx-auto">
+            <p className="text-foreground/80 max-w-2xl mx-auto">
               Contamos con las certificaciones necesarias que avalan la calidad de nuestros servicios
             </p>
           </div>
@@ -187,7 +187,7 @@ const Socios = () => {
                     <cert.icon className="h-8 w-8" />
                   </div>
                   <h3 className="font-semibold text-foreground mb-2">{cert.name}</h3>
-                  <p className="text-sm text-muted-foreground">{cert.description}</p>
+                  <p className="text-sm text-foreground/75">{cert.description}</p>
                 </CardContent>
               </Card>
             ))}
@@ -202,7 +202,7 @@ const Socios = () => {
             <h2 className="text-3xl md:text-4xl font-bold text-primary-foreground">
               ¿Listo para Trabajar con Nosotros?
             </h2>
-            <p className="text-lg text-primary-foreground/80">
+            <p className="text-lg text-primary-foreground/90">
               Únete a empresas como Aceros Arequipa, SUNEDU, Nestlé y Cruz del Sur
               que ya confían en nuestros servicios eléctricos.
             </p>
