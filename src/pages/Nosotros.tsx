@@ -4,7 +4,6 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Layout } from "@/components/layout/Layout";
 import { SEO } from "@/components/seo/SEO";
 import { Link } from "react-router-dom";
-import equipoTrabajoImg from "@/assets/about/equipo-trabajo.png";
 
 // Valores de la empresa
 const values = [
@@ -129,7 +128,7 @@ const Nosotros = () => {
               <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6">
                 Más de 5 Años Iluminando el Perú
               </h2>
-              <div className="space-y-4 text-muted-foreground">
+              <div className="space-y-4 text-primary/75">
                 <p>
                   ELECTRINOVA PERÚ nació con la visión de transformar el sector
                   de servicios eléctricos en el país. Desde nuestros inicios, nos hemos
@@ -151,7 +150,7 @@ const Nosotros = () => {
             <div className="relative">
               <div className="aspect-square rounded-2xl overflow-hidden">
                 <img
-                  src={equipoTrabajoImg}
+                  src="/images/equipo-trabajo.png"
                   alt="Equipo ELECTRINOVA trabajando en mantenimiento de subestación"
                   className="w-full h-full object-cover"
                 />
@@ -166,7 +165,7 @@ const Nosotros = () => {
       </section>
 
       {/* Mission, Vision Section */}
-      <section className="section-padding bg-secondary/30">
+      <section className="section-padding bg-primary/5">
         <div className="container-custom">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {/* Misión */}
@@ -179,7 +178,7 @@ const Nosotros = () => {
                   </div>
                   <h3 className="text-2xl font-bold text-foreground">Misión</h3>
                 </div>
-                <p className="text-muted-foreground leading-relaxed">
+                <p className="text-primary/75 leading-relaxed">
                   Brindar servicios eléctricos de alta calidad que superen las expectativas
                   de nuestros clientes, garantizando seguridad, eficiencia y durabilidad
                   en cada proyecto. Nos comprometemos a utilizar las mejores prácticas
@@ -198,7 +197,7 @@ const Nosotros = () => {
                   </div>
                   <h3 className="text-2xl font-bold text-foreground">Visión</h3>
                 </div>
-                <p className="text-muted-foreground leading-relaxed">
+                <p className="text-primary/75 leading-relaxed">
                   Ser reconocidos como la empresa líder en servicios eléctricos del Perú,
                   destacando por nuestra excelencia técnica, innovación constante y
                   compromiso con la satisfacción del cliente. Aspiramos a expandir
@@ -227,7 +226,7 @@ const Nosotros = () => {
             {values.map((value, index) => (
               <Card
                 key={value.title}
-                className="border border-border/50 bg-card text-center card-hover"
+                className="border border-primary/15 bg-card text-center card-hover"
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
                 <CardContent className="p-6">
@@ -235,7 +234,7 @@ const Nosotros = () => {
                     <value.icon className="h-8 w-8" />
                   </div>
                   <h3 className="text-xl font-semibold text-foreground mb-2">{value.title}</h3>
-                  <p className="text-sm text-muted-foreground">{value.description}</p>
+                  <p className="text-sm text-primary/70">{value.description}</p>
                 </CardContent>
               </Card>
             ))}
