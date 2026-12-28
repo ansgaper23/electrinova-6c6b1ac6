@@ -76,8 +76,8 @@ const Proyectos = () => {
       <section className="py-8 bg-background border-b border-border">
         <div className="container-custom">
           <div className="flex flex-wrap items-center justify-center gap-3">
-            <Filter className="h-5 w-5 text-muted-foreground" />
-            <span className="text-muted-foreground mr-2">Filtrar por:</span>
+            <Filter className="h-5 w-5 text-blue-900" />
+            <span className="text-blue-900 mr-2">Filtrar por:</span>
             {sectors.map((sector) => (
               <Button
                 key={sector}
@@ -94,7 +94,7 @@ const Proyectos = () => {
       </section>
 
       {/* Projects Grid */}
-      <section className="section-padding bg-secondary/30">
+      <section className="section-padding bg-blue-50">
         <div className="container-custom">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {filteredProjects.map((project, index) => (
@@ -132,11 +132,11 @@ const Proyectos = () => {
                   <h3 className="text-xl font-semibold text-foreground mb-2 group-hover:text-accent transition-colors">
                     {project.title}
                   </h3>
-                  <p className="text-muted-foreground text-sm mb-4 line-clamp-2">
+                  <p className="text-blue-900 text-sm mb-4 line-clamp-2">
                     {project.description}
                   </p>
                   {project.activities && (
-                    <ul className="text-xs text-muted-foreground mb-4 space-y-1">
+                    <ul className="text-xs text-blue-900 mb-4 space-y-1">
                       {project.activities.slice(0, 2).map((activity, i) => (
                         <li key={i} className="flex items-start gap-1">
                           <span className="text-accent">•</span>
@@ -145,7 +145,7 @@ const Proyectos = () => {
                       ))}
                     </ul>
                   )}
-                  <div className="flex items-center justify-between text-sm text-muted-foreground">
+                  <div className="flex items-center justify-between text-sm text-blue-900">
                     <div className="flex items-center gap-1">
                       <MapPin className="h-4 w-4" />
                       {project.location}
@@ -162,7 +162,7 @@ const Proyectos = () => {
 
           {filteredProjects.length === 0 && (
             <div className="text-center py-16">
-              <p className="text-muted-foreground text-lg">
+              <p className="text-blue-900 text-lg">
                 No hay proyectos disponibles para este filtro.
               </p>
             </div>
